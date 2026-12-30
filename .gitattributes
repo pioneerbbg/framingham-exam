@@ -1,0 +1,5 @@
+# 不讓 git 自動轉換資料檔換行，確保任何電腦取得的檔案位元組都相同（原始檔以 CR 換行）
+*.csv -text
+*.tsv -text
+*.py text eol=lf
+*.md text eol=lf

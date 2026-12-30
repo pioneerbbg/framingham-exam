@@ -1,0 +1,14 @@
+# 金鑰與環境變數：不可進版控
+.env
+.env.*
+*.pem
+*.key
+# Python 暫存與虛擬環境
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+# 作業系統雜檔
+.DS_Store
+Thumbs.db

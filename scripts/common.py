@@ -8,7 +8,7 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "data" / "framingham.csv"
 CLEAN = ROOT / "QC" / "framingham_clean_v1.csv"
-RAW_SHA256 = "02c0e57dc0361b420becf1facec0a054af06c420eae0ae2faf0fdc8591fadb018"
+RAW_SHA256 = "2c0e57dc0361b420becf1facec0a054af06c420eae0ae2faf0fdc8591fadb018"
 RAW_URL = ("https://raw.githubusercontent.com/GauravPadawe/Framingham-Heart-Study/"
            "43cda49873de043c4f155e7cde17d6be9a196d0a/framingham.csv")
 TARGET = "TenYearCHD"

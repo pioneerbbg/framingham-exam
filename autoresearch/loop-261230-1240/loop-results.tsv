@@ -1,0 +1,11 @@
+# metric_direction: higher_is_better
+iteration	timestamp	commit	metric	delta	guard	guard-metric	status	description
+0	2026-12-30T12:40:39+08:00	a6c73ed	0.723710	0.0	pass	-	baseline	logistic regression（中位數補值＋標準化）；雜訊 0.0
+1	2026-12-30T12:40:41+08:00	24d8fbe	0.726297	+0.002587	pass	-	keep	加強 L2 正則化（C=0.01）
+2	2026-12-30T12:40:43+08:00	71ee01d	0.722939	-0.003358	pass	-	discard	改用淺層梯度提升樹（可直接處理缺值）
+3	2026-12-30T12:40:54+08:00	453585d	0.725318	-0.000979	pass	-	discard	偏態連續欄位取對數（菸量、膽固醇、血壓、BMI、血糖）
+4	2026-12-30T12:40:56+08:00	75b1c27	0.724080	-0.002217	pass	-	discard	加入遺漏指標欄（add_indicator）
+5	2026-12-30T12:40:58+08:00	3323ecf	0.727846	+0.001549	pass	-	keep	logistic regression 與淺層提升樹的機率平均
+6	2026-12-30T12:41:12+08:00	2c1da56	0.724881	-0.002965	pass	-	discard	平均組合再加入隨機森林（葉節點至少 40 人）
+7	2026-12-30T12:41:15+08:00	8531955	0.727904	+0.000058	pass	-	discard	提升樹改用純加法結構（max_depth=1，無交互作用）
+8	2026-12-30T12:41:17+08:00	96c1b0d	0.728298	+0.000452	pass	-	discard	提高 logistic regression 權重為 2:1

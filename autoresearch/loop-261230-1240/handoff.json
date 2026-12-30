@@ -1,0 +1,1 @@
+{"version":"2.1.0","source":"loop","timestamp":"2026-12-30T12:41:43+08:00","status":"BOUNDED","results_tsv":"autoresearch/loop-261230-1240/loop-results.tsv","findings":[],"config":{"goal":"提高預測 TenYearCHD 的 CV AUC","scope":"model.py","metric":"5-fold CV AUC","direction":"higher_is_better","verify":"python evaluate.py --score"}}

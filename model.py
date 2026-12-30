@@ -1,8 +1,11 @@
 """autoresearch 唯一可以修改的檔案。必須提供 build_model()，回傳可 fit / predict_proba 的模型。"""
-from sklearn.ensemble import HistGradientBoostingClassifier
+from sklearn.impute import SimpleImputer
+from sklearn.linear_model import LogisticRegression
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler
 
 
 def build_model():
-    # 淺樹＋低學習率，避免在五百多個事件上過度配適；缺值由樹自行處理
-    return HistGradientBoostingClassifier(max_depth=2, learning_rate=0.04, max_iter=150,
-                                          l2_regularization=5, random_state=0)
+    # 中位數補值 → 標準化 → logistic regression；三步都只在訓練折上 fit
+    return make_pipeline(SimpleImputer(strategy="median"), StandardScaler(),
+                         LogisticRegression(C=0.01, max_iter=2000))

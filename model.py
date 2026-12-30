@@ -7,5 +7,5 @@ from sklearn.preprocessing import StandardScaler
 
 def build_model():
     # 中位數補值 → 標準化 → logistic regression；三步都只在訓練折上 fit
-    return make_pipeline(SimpleImputer(strategy="median", add_indicator=True), StandardScaler(),
+    return make_pipeline(SimpleImputer(strategy="median"), StandardScaler(),
                          LogisticRegression(C=0.01, max_iter=2000))

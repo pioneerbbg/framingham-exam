@@ -27,8 +27,8 @@ def suspicious(df):
         ("heartRate", df.heartRate >= 140, "保留", "心搏過速，臨床上可能；在官方記載範圍 37–220 內"),
         ("glucose", df.glucose >= 300, "保留", "隨機血糖，且該筆皆標為糖尿病，彼此相符；在官方記載範圍 39–478 內"),
         ("diaBP", (df.sysBP - df.diaBP) < 20, "保留", "脈壓差偏小，但收縮壓仍高於舒張壓，無法判定哪一格有誤"),
-        ("prevalentHyp", (df.prevalentHyp == 0) & ((df.sysBP >= 140) | (df.diaBP >= 90)), "保留", "高血壓定義依兩次檢查的平均，單次偏高不構成矛盾"),
-        ("prevalentHyp", (df.prevalentHyp == 1) & (df.BPMeds == 0) & (df.sysBP < 140) & (df.diaBP < 90), "保留", "同上，單次正常不構成矛盾"),
+        ("prevalentHyp", (df.prevalentHyp == 0) & ((df.sysBP >= 140) | (df.diaBP >= 90)), "保留", "高血壓需服藥，或第二次檢查的平均血壓達標；本欄單次偏高不構成矛盾"),
+        ("prevalentHyp", (df.prevalentHyp == 1) & (df.BPMeds == 0) & (df.sysBP < 140) & (df.diaBP < 90), "保留", "高血壓需服藥，或第二次檢查的平均血壓達標；本欄單次正常不構成矛盾"),
     ]
     rows = []
     for c, m, act, why in rules:

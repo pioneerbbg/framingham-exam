@@ -12,4 +12,4 @@ def build_model():
                        LogisticRegression(C=0.01, max_iter=2000))
     gb = HistGradientBoostingClassifier(max_depth=2, learning_rate=0.04, max_iter=150,
                                         l2_regularization=5, random_state=0)
-    return VotingClassifier([("lr", lr), ("gb", gb)], voting="soft", weights=[2, 1])
+    return VotingClassifier([("lr", lr), ("gb", gb)], voting="soft")

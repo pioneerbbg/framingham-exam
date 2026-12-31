@@ -33,14 +33,14 @@ test 分數，並附 95% CI。CV 分數在 autoresearch 中被反覆用來挑選
 
 ## 第 5 題 GitHub
 
-- repo 網址：＿＿＿＿＿＿＿＿（待本人完成）
-- GitHub Pages 網址：＿＿＿＿＿＿＿＿（待本人完成）
+- repo 網址：https://github.com/pioneerbbg/framingham-exam
+- GitHub Pages 網址：https://pioneerbbg.github.io/framingham-exam/
 
 ## 加分題 為什麼不直接推到 main
 
 main 是別人會直接使用的正式版本。先推到分支並開 draft PR，可以讓別人看清楚改了什麼、提出意見，確認無誤才合併；有問題也不會影響正式版本。draft 狀態表示還沒準備好合併。講義在分支 `handout`，檔案為 `docs/一頁講義.md`。
 
-- PR 網址：＿＿＿＿＿＿＿＿（待本人完成）
+- PR 網址：https://github.com/pioneerbbg/framingham-exam/pull/1（draft）
 
 ## 反思（依真實過程寫成的草稿，請本人核對並改寫）
 
